@@ -42,7 +42,9 @@ The app is free. It is a helper, not a replacement for Minecraft: it needs Minec
 
 **Support email:** imgmineeworks@gmail.com
 
-**Privacy policy URL:** none live as of 18 December 2026. The app carries its policy inside the app (Legal Centre, last updated 2 December 2026); it is not served at a public web address, and the backend path the app looks for (`/app/legal`) returns 404. The only live page, https://67-launcher.netlify.app/privacy, is the addon website's policy and does not describe the app. A public policy page has to be published before the listing is submitted.
+**Privacy policy URL:** https://sfv2l5lrrc.apps.bot-hosting.cloud/app/legal
+
+That page is live, plain HTML, no login, titled "Privacy Policy - IM Launcher", names package com.imgmine.launcher67 and is dated 18 December 2026. Use it as the store's privacy policy field. The copy inside the app's Legal Centre is a separate, older text.
 
 ## 6. What the app does not do
 

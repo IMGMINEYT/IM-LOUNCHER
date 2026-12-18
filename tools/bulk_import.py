@@ -9,7 +9,7 @@ Needs env GH_TOKEN (repo contents + releases write).
 """
 import base64, io, json, os, re, sys, time, zipfile, urllib.request, urllib.error
 
-REPO = "IMGMINEYT/launcher-db"
+REPO = "IMGMINEYT/IM-LOUNCHER"
 BRANCH = "main"
 TYPES = {".mcaddon": "addon", ".mcworld": "world", ".mcpack": "pack", ".mctemplate": "template"}
 TOK = os.environ.get("GH_TOKEN", "")

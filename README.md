@@ -38,6 +38,7 @@ Works on Android 5.0 (API 21) and newer. The APK is about 4.3 MB and runs on 32-
 - YouTube: https://www.youtube.com/@IMGMINE
 - Telegram: https://t.me/IMGMINE_CHANNEL
 - Instagram: https://www.instagram.com/img_mine.yt/
+- Privacy policy: https://sfv2l5lrrc.apps.bot-hosting.cloud/app/legal
 
 ## Legal
 

@@ -1,6 +1,6 @@
 # Uptodown listing kit: IM Launcher
 
-Prepared 18 December 2026 for release 1.0.0 (build 122).
+Prepared 18 December 2026 for release 1.0.0 (build 123).
 
 ## 1. Name and tagline
 
@@ -61,10 +61,10 @@ IM Launcher is an independent app made by IMGMINE. It is not affiliated with, en
 | Field | Value |
 | --- | --- |
 | Version name | 1.0.0 |
-| Version code | 122 |
+| Version code | 123 |
 | Package name | com.imgmine.launcher67 |
 | Minimum Android | Android 5.0 Lollipop (API 21). Read from the APK manifest (`minSdkVersion 21`); target SDK is 33. |
-| File size | 4,463,836 bytes (about 4.3 MB) |
+| File size | 4,463,915 bytes (about 4.3 MB) |
 | Architecture | Universal APK, no CPU restriction: it contains armeabi-v7a, arm64-v8a, x86 and x86_64 libraries (a bundled audio decoder), so it runs on 32-bit and 64-bit phones and on x86 emulators. |
 | APK file name | IM-LOUNCHER-1.0.0.apk |
 
@@ -79,6 +79,7 @@ That page is live, plain HTML, no login, titled "Privacy Policy - IM Launcher", 
 ## 6. What the app does not do
 
 - No account or sign-up is needed to use the app.
+- No ads.
 - No in-app purchases and no paid features. The app is free.
 - No personal data is collected beyond an anonymous install count, which sends a random install id, the app version, the device model and the Android version. The app has no analytics of its own, and it does not sell or share data.
 - It does not include Minecraft, does not download the game, and does not bypass buying it.

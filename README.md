@@ -8,7 +8,7 @@ IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedroc
 
 ## Download
 
-- GitHub Releases: [1.0.0, build 123](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-123)
+- GitHub Releases: [1.0.0, build 123](https://github.com/IMGMINEYT/IM-LOUNCHER/releases/tag/build-123)
 - AndroidHIT: [IM Launcher](https://www.androidhit.de/en/app/im-launcher-com-imgmine-launcher67)
 
 | Start | Addon browser | Addon download |
@@ -29,7 +29,7 @@ IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedroc
 
 ## Install
 
-1. Download `IM-LOUNCHER-1.0.0.apk` from [Releases](https://github.com/IMGMINEYT/launcher-db/releases/latest).
+1. Download `IM-LOUNCHER-1.0.0.apk` from [Releases](https://github.com/IMGMINEYT/IM-LOUNCHER/releases/latest).
 2. Open the file. Android will ask whether to allow installs from this source: allow it, then tap Install.
 3. Open IM Launcher and accept the permissions it asks for. The floating ball needs "display over other apps", and downloading and installing addons needs file access.
 
@@ -37,7 +37,7 @@ Works on Android 5.0 (API 21) and newer. The APK is about 4.3 MB and runs on 32-
 
 ## Latest version
 
-1.0.0, build 123. Release: [build-123](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-123).
+1.0.0, build 123. Release: [build-123](https://github.com/IMGMINEYT/IM-LOUNCHER/releases/tag/build-123).
 
 ## Support
 

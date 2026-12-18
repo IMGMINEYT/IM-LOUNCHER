@@ -6,6 +6,11 @@ IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedroc
 
 [Watch the trailer](https://www.youtube.com/watch?v=NzftG8xVK6M)
 
+## Download
+
+- GitHub Releases: [1.0.0, build 123](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-123)
+- AndroidHIT: [IM Launcher](https://www.androidhit.de/en/app/im-launcher-com-imgmine-launcher67)
+
 | Start | Addon browser | Addon download |
 | --- | --- | --- |
 | <img src="media/screenshots/01-start.png" width="230"> | <img src="media/screenshots/02-addons.png" width="230"> | <img src="media/screenshots/03-addon-download.png" width="230"> |

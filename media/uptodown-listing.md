@@ -42,15 +42,13 @@ The app is free. It is a helper, not a replacement for Minecraft: it needs Minec
 
 **Support email:** imgmineeworks@gmail.com
 
-**Privacy policy URL:** none live as of 18 December 2026. The app carries its privacy policy inside the app (Legal Centre, last updated 2 December 2026) and it is not served at a public web address; the backend path the app looks for (`/app/legal`) returns 404. The only live policy page, https://67-launcher.netlify.app/privacy, is the addon website's policy and does not describe the app. A public policy page has to be published before the listing is submitted, and it needs to mention the Google AdMob ads the app shows; the in-app text still says there is no advertising SDK.
+**Privacy policy URL:** none live as of 18 December 2026. The app carries its policy inside the app (Legal Centre, last updated 2 December 2026); it is not served at a public web address, and the backend path the app looks for (`/app/legal`) returns 404. The only live page, https://67-launcher.netlify.app/privacy, is the addon website's policy and does not describe the app. A public policy page has to be published before the listing is submitted.
 
 ## 6. What the app does not do
 
 - No account or sign-up is needed to use the app.
-- No in-app purchases and no paid features. The app is free, and it shows rewarded ads from Google AdMob instead.
+- No in-app purchases and no paid features. The app is free.
 - No personal data is collected beyond an anonymous install count, which sends a random install id, the app version, the device model and the Android version. The app has no analytics of its own, and it does not sell or share data.
 - It does not include Minecraft, does not download the game, and does not bypass buying it.
 - It does not run addons by itself; addons are installed into Minecraft and enabled there by the user.
 - It does not collect or publish the user's contacts, photos, messages or location.
-
-Note for the listing copy: the app does show ads, so "no ads" must not appear in the store text. The accurate line is the one above: free, with rewarded ads from Google AdMob, and no feature locked behind an ad.

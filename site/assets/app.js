@@ -1,6 +1,6 @@
 (function(){
-  var SRC=['https://raw.githubusercontent.com/IMGMINEYT/launcher-db/main/data/addons.json','https://cdn.jsdelivr.net/gh/IMGMINEYT/launcher-db@main/data/addons.json'];
-  var RAW='https://raw.githubusercontent.com/IMGMINEYT/launcher-db/main/',CDN='https://cdn.jsdelivr.net/gh/IMGMINEYT/launcher-db@main/';
+  var SRC=['https://raw.githubusercontent.com/IMGMINEYT/IM-LOUNCHER/main/data/addons.json','https://cdn.jsdelivr.net/gh/IMGMINEYT/IM-LOUNCHER@main/data/addons.json'];
+  var RAW='https://raw.githubusercontent.com/IMGMINEYT/IM-LOUNCHER/main/',CDN='https://cdn.jsdelivr.net/gh/IMGMINEYT/IM-LOUNCHER@main/';
   var PAGE=24, state={all:[],q:'',type:'all',sort:'new',shown:PAGE};
   var $=function(id){return document.getElementById(id)};
   var grid=$('grid'),count=$('count'),more=$('more'),chips=$('chips'),dlg=$('dlg');

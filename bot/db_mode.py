@@ -31,7 +31,7 @@ from pathlib import Path
 
 from telethon import events, errors
 
-GH_REPO = os.environ.get("GH_REPO", "IMGMINEYT/launcher-db")
+GH_REPO = os.environ.get("GH_REPO", "IMGMINEYT/IM-LOUNCHER")
 GH_TOKEN = os.environ.get("GH_TOKEN", "")
 BRANCH = "main"
 DATA_PATH = "data/addons.json"

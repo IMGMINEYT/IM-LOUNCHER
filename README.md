@@ -18,7 +18,7 @@ IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedroc
 - Finds addon files already on the phone (.mcaddon, .mcpack, .mcworld, .mctemplate) and installs them.
 - Optional stream chat overlay for YouTube, Kick and Twitch, shown inside the game.
 - Five themes, a commands library, a server list, Minecraft news, three small games, 20 languages, and backup and restore.
-- Free. The app shows a small number of Google AdMob rewarded ads, and no feature is locked behind one.
+- Free.
 
 ## Install
 

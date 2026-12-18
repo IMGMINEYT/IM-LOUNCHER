@@ -12,12 +12,12 @@ IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedroc
 
 ## What it does
 
-- One tap starts Minecraft and leaves a small ball on screen. Tap the ball to open the addon window over the game, without leaving it.
-- Search addons, worlds, textures, skins and seeds in that window, with Latest and Popular lists and a download button on every item.
-- A download manager with pause, resume, retry, progress and history.
-- Finds addon files already on the phone (.mcaddon, .mcpack, .mcworld, .mctemplate) and installs them.
-- Optional stream chat overlay for YouTube, Kick and Twitch, shown inside the game.
-- Five themes, a commands library, a server list, Minecraft news, three small games, 20 languages, and backup and restore.
+- One tap starts Minecraft and leaves a small floating ball on screen. Tap it to open the addon window over the game, without leaving your world.
+- Search addons, worlds, texture packs, skins, seeds and commands from one box, each with a Latest and a Popular view, the real download count, the author and a preview image.
+- A download manager with progress, speed and remaining time, pause, resume, cancel and retry, plus a library of everything you have downloaded.
+- Finds addon, world and texture files already on the phone and installs them.
+- Optional live stream chat from YouTube, Kick or Twitch, shown as floating messages inside the game.
+- Five themes, full screen mode, a server list, a command library with copy buttons, Minecraft news, three small games, 20 languages, and backup and restore.
 - Free.
 
 ## Install
@@ -30,7 +30,7 @@ Works on Android 5.0 (API 21) and newer. The APK is about 4.3 MB and runs on 32-
 
 ## Latest version
 
-1.0.0, build 118. Release: [build-118](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-118).
+1.0.0, build 122. Release: [build-122](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-122).
 
 ## Support
 

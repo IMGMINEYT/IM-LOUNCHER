@@ -1,2 +1,50 @@
-# launcher-db
-Addon database for 67 Launcher
+# IM Launcher
+
+An Android app for Minecraft Bedrock: it opens the game, keeps a small addon browser floating over it, and installs the addons you pick.
+
+IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedrock already installed on the phone and manages the addons you choose to install.
+
+| Start | Addon browser | Addon download |
+| --- | --- | --- |
+| <img src="media/screenshots/01-start.png" width="230"> | <img src="media/screenshots/02-addons.png" width="230"> | <img src="media/screenshots/03-addon-download.png" width="230"> |
+| Settings | Stream chat | |
+| <img src="media/screenshots/04-settings.png" width="230"> | <img src="media/screenshots/05-stream-chat.png" width="230"> | |
+
+## What it does
+
+- One tap starts Minecraft and leaves a small ball on screen. Tap the ball to open the addon window over the game, without leaving it.
+- Search addons, worlds, textures, skins and seeds in that window, with Latest and Popular lists and a download button on every item.
+- A download manager with pause, resume, retry, progress and history.
+- Finds addon files already on the phone (.mcaddon, .mcpack, .mcworld, .mctemplate) and installs them.
+- Optional stream chat overlay for YouTube, Kick and Twitch, shown inside the game.
+- Five themes, a commands library, a server list, Minecraft news, three small games, 20 languages, and backup and restore.
+- Free. The app shows a small number of Google AdMob rewarded ads, and no feature is locked behind one.
+
+## Install
+
+1. Download `IM-LOUNCHER-1.0.0.apk` from [Releases](https://github.com/IMGMINEYT/launcher-db/releases/latest).
+2. Open the file. Android will ask whether to allow installs from this source: allow it, then tap Install.
+3. Open IM Launcher and accept the permissions it asks for. The floating ball needs "display over other apps", and downloading and installing addons needs file access.
+
+Works on Android 5.0 (API 21) and newer. The APK is about 4.3 MB and runs on 32-bit and 64-bit phones.
+
+## Latest version
+
+1.0.0, build 118. Release: [build-118](https://github.com/IMGMINEYT/launcher-db/releases/tag/build-118).
+
+## Support
+
+- Email: imgmineeworks@gmail.com
+- YouTube: https://www.youtube.com/@IMGMINE
+- Telegram: https://t.me/IMGMINE_CHANNEL
+- Instagram: https://www.instagram.com/img_mine.yt/
+
+## Legal
+
+IM Launcher is an independent, unofficial app. It is not affiliated with, endorsed by, sponsored by or approved by Mojang Studios or Microsoft. The app contains no Minecraft code, assets or artwork. Minecraft is a trademark of Mojang Synergies AB and is used here only to describe what the app works with. The app only manages addons that the user chooses to install and launches the game already installed on the device.
+
+Addons are downloaded from third-party sites and belong to their authors. See [LEGAL.md](LEGAL.md) for the full notice.
+
+## Licence
+
+Copyright (c) 2026 IMGMINE. All rights reserved. Free to download and use on your own devices; no resale, no repackaging, and the source is not licensed for reuse. See [LICENSE](LICENSE).

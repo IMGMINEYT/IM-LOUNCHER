@@ -4,6 +4,8 @@ An Android app for Minecraft Bedrock: it opens the game, keeps a small addon bro
 
 IM Launcher does not include Minecraft. It launches the copy of Minecraft Bedrock already installed on the phone and manages the addons you choose to install.
 
+[Watch the trailer](https://www.youtube.com/watch?v=NzftG8xVK6M)
+
 | Start | Addon browser | Addon download |
 | --- | --- | --- |
 | <img src="media/screenshots/01-start.png" width="230"> | <img src="media/screenshots/02-addons.png" width="230"> | <img src="media/screenshots/03-addon-download.png" width="230"> |
